@@ -1,0 +1,231 @@
+/* Container */
+.company-projects-container {
+  padding: 20px;
+}
+
+/* Section */
+.projects-section {
+  margin-bottom: 40px;
+}
+
+.section-title {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #463271;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Horizontal row for projects */
+.projects-row {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.projects-row::-webkit-scrollbar {
+  height: 8px;
+}
+
+.projects-row::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+.projects-row::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 4px;
+}
+
+/* Grid fallback */
+.projects-grid {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+
+/* Project card */
+.project-card {
+  border-radius: 12px;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  flex: 0 0 250px; /* for horizontal scroll */
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Project Image */
+.project-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* No Image Placeholder */
+.no-image {
+  width: 100%;
+  height: 150px;
+  background: #f0f0f0;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+/* Project Details */
+.project-details {
+  text-align: left;
+}
+
+.project-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.project-details p {
+  font-size: 0.9rem;
+  margin: 2px 0;
+  color: #555;
+}
+
+/* Divider */
+.divider {
+  height: 2px;
+  background: #ddd;
+  margin: 30px 0;
+}
+
+/* See More Button */
+.see-more-btn {
+  text-align: center;
+  margin-top: 15px;
+  cursor: pointer;
+  color: #463271;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+
+.see-more-btn:hover {
+  color: #6c63ff;
+}
+
+/* Loading & Error */
+.loading,
+.error {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-top: 50px;
+  color: #463271;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .project-card {
+    flex: 0 0 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-card {
+    flex: 0 0 150px;
+  }
+}
+
+/* Full page overlay */
+.projects-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #f9f9f9;
+  overflow-y: auto;
+  z-index: 9999;
+  padding: 20px;
+}
+
+.overlay-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.overlay-header h2 {
+  font-size: 1.8rem;
+  color: #463271;
+}
+
+.overlay-header button {
+  padding: 6px 15px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.projects-grid-overlay {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+/* Perfectly centered circular See All button */
+
+
+.projects-row {
+  display: flex;
+  align-items: center;
+  gap: 0; /* remove all default spacing between items */
+  overflow-x: auto;
+  padding-bottom: 10px;
+  scroll-behavior: smooth;
+}
+
+.project-card {
+  margin-right: 6px; /* small spacing between cards only */
+}
+
+.see-all-btn {
+  flex: 0 0 auto;
+  width: 75px;
+  height: 75px;
+  border-radius: 50%;
+  background-color: #28a745;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  margin-left: 0; /* completely removes space before the button */
+}
+
+.see-all-btn span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  line-height: 1;
+  text-align: center;
+}
+
+.see-all-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}

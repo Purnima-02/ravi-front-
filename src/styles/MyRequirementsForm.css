@@ -1,0 +1,124 @@
+/* =====================================
+   MY REQUIREMENTS FORM - PROFESSIONAL STYLE
+   ===================================== */
+
+.requirements-form {
+  width: 650px;
+  margin: 3rem auto;
+  padding: 2.8rem;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  color: #111827; /* Default text color inside the form */
+}
+
+.requirements-form:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 45px rgba(0, 0, 0, 0.12);
+}
+
+.requirements-form p {
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #111827; /* Text color for headings/paragraphs */
+  text-align: center;
+  margin-bottom: 1rem;
+  letter-spacing: 0.4px;
+}
+
+/* ===========================
+   INPUT STYLING
+   =========================== */
+.requirements-form input,
+.requirements-form textarea {
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background: #ffffff; /* White background for inputs */
+  font-size: 1rem;
+  color: #111827; /* Text color inside inputs */
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.requirements-form input:focus,
+.requirements-form textarea:focus {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Placeholder style */
+.requirements-form ::placeholder {
+  color: #6b7280; /* Slightly darker placeholder for readability */
+}
+
+/* ===========================
+   BUTTON STYLING
+   =========================== */
+.requirements-form button {
+  background: linear-gradient(90deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+  padding: 0.95rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  letter-spacing: 0.5px;
+  margin-top: 0.6rem;
+}
+
+.requirements-form button:hover {
+  background: linear-gradient(90deg, #1e40af, #1d4ed8);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* ===========================
+   GRID LAYOUT (Optional)
+   =========================== */
+.requirements-form input:nth-child(n + 2):nth-child(-n + 10) {
+  flex: 1;
+}
+
+@media (min-width: 768px) {
+  .requirements-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.3rem;
+  }
+
+  .requirements-form p {
+    grid-column: span 2;
+  }
+
+  .requirements-form button {
+    grid-column: span 2;
+  }
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+   =========================== */
+@media (max-width: 768px) {
+  .requirements-form {
+    margin: 2rem 1rem;
+    padding: 2rem;
+  }
+
+  .requirements-form p {
+    font-size: 1.6rem;
+  }
+
+  .requirements-form button {
+    font-size: 0.95rem;
+  }
+}

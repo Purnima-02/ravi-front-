@@ -1,0 +1,376 @@
+/* ================= BASE STYLES ================= */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7f8fa;
+  margin: 0;
+  padding: 0;
+  color: #1f2937;
+}
+
+/* ================= CARD WRAPPER ================= */
+.franchise-card {
+  max-width: 950px;
+  margin: 3rem auto;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.franchise-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* ================= HEADER ================= */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 1.8rem;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.franchise-profile-pic {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 3px solid #d4af37;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= DETAILS 2×2 GRID ================= */
+.franchise-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.franchise-details p {
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 1rem;
+  font-size: 1rem;
+  color: #374151;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.franchise-details p:hover {
+  background: #fffbea;
+  transform: scale(1.02);
+}
+
+/* ================= PROPERTY SECTION CARDS (2x2 GRID) ================= */
+.property-sections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 🔥 Force 2 columns always */
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.property-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  padding: 1.5rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-top: 5px solid transparent;
+}
+
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.property-card h4 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.property-card p {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.3rem 0;
+}
+
+.property-card span {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: #6b7280;
+  text-decoration: underline;
+}
+
+/* ===== Color-coded cards ===== */
+.property-card.assigned {
+  border-top-color: #3b82f6;
+}
+.property-card.assigned p {
+  color: #3b82f6;
+}
+.property-card.verified {
+  border-top-color: #16a34a;
+}
+.property-card.verified p {
+  color: #16a34a;
+}
+.property-card.pending {
+  border-top-color: #f59e0b;
+}
+.property-card.pending p {
+  color: #f59e0b;
+}
+
+/* ================= PROPERTY LIST ================= */
+.property-list-card {
+  background: #fff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  animation: slideUp 0.35s ease;
+}
+
+.property-list-card h4 {
+  font-size: 1.2rem;
+  color: #111827;
+  margin-bottom: 1rem;
+  border-left: 5px solid #d4af37;
+  padding-left: 10px;
+}
+
+.property-list-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* 1️⃣ LI container */
+.property-list-card li {
+  display: flex;
+  justify-content: flex-start; /* items hug their content */
+  align-items: center;
+  gap: 0.8rem; /* spacing between info and button */
+  padding: 0.7rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+
+.property-list-card li:hover {
+  background: #fdf7e3;
+}
+
+/* 2️⃣ Property info takes remaining space */
+.property-info {
+  flex: 1;          /* takes all remaining space */
+  color: #374151;
+  font-weight: 600;
+  cursor: pointer;  /* optional, if clickable */
+}
+
+.property-info:hover {
+  color: #d4af37;
+}
+.property-list-card li .btn-sm {
+  display: inline-block !important; /* prevent stretching */
+  width: auto !important;           /* shrink to fit text */
+  min-width: 0 !important;          /* remove inherited min-width */
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  white-space: nowrap;              /* prevent text wrapping */
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  display: inline-block;  /* prevents full width */
+  width: auto;            /* ensures it fits content */
+  text-align: center;     /* optional, centers text */
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-success {
+  background: #d4af37;
+  color: #fff;
+}
+.btn-success:hover {
+  background: #c59b25;
+}
+.btn-primary {
+  background: #111827;
+  color: #fff;
+}
+.btn-secondary {
+  background: #9ca3af;
+  color: white;
+}
+.btn-secondary:hover {
+  background: #6b7280;
+}
+/* Small button variant */
+.btn-sm {
+  display: inline-block;  /* ensures it doesn’t stretch */
+  width: auto;            /* shrink to fit content */
+  min-width: 0;           /* remove inherited min-width if any */
+  padding: 0.25rem 0.6rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  text-align: center;
+}
+
+
+
+/* ================= MODAL ================= */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(31, 41, 55, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  backdrop-filter: blur(3px);
+  animation: fadeIn 0.3s ease forwards;
+}
+
+.modal-content {
+  background: #fff;
+  padding: 1.8rem;
+  border-radius: 14px;
+  width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.35s ease;
+}
+
+.modal-content label {
+  display: block;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.4rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 1.3rem;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3f4f6;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af37;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c59b25;
+}
+
+/* ================= FOOTER ACTIONS ================= */
+.profile-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  padding-top: 1.2rem;
+  border-top: 2px solid #f0f0f0;
+  margin-top: 2rem;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .franchise-details {
+    grid-template-columns: 1fr;
+  }
+
+  .property-sections-grid {
+    grid-template-columns: 1fr; /* Single column for mobile */
+  }
+
+  .profile-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .franchise-profile-pic {
+    width: 95px;
+    height: 95px;
+  }
+
+  .modal-content {
+    width: 90%;
+  }
+
+  .property-list-card li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+
+/* ================= UTILITIES ================= */
+.text-center {
+  text-align: center;
+}
+.text-gold {
+  color: #d4af37;
+}
+.bg-light {
+  background: #f9fafb;
+}
+.shadow-sm {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Subtle hover color transition */
+.property-list-card li:hover .property-info {
+  color: #b48a1b;
+  transition: color 0.3s ease;
+}

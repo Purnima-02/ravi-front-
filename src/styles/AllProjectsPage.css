@@ -1,0 +1,172 @@
+/* ---------- All Projects Page ---------- */
+.all-projects-container {
+  display: flex;
+  padding: 5rem 2rem; /* Adjusted padding for navbar */
+  background: #f9fafb;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #1e293b;
+  gap: 2rem;
+}
+
+/* ---------- Sidebar Filter (Sticky Left) ---------- */
+.filters-sidebar {
+  flex: 0 0 250px; /* Fixed width for sidebar */
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  position: sticky;
+  top: 100px; /* Distance from top navbar */
+  height: fit-content;
+}
+
+/* Input & Select Styles */
+.filters-sidebar input,
+.filters-sidebar select {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s;
+}
+
+.filters-sidebar input:focus,
+.filters-sidebar select:focus {
+  border-color: #463271;
+  box-shadow: 0 0 0 2px rgba(70, 50, 113, 0.15);
+}
+
+/* Apply & Reset Buttons */
+.filters-sidebar button {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.filters-sidebar .apply-btn {
+  background: #463271;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.filters-sidebar .apply-btn:hover {
+  background: #5e47a0;
+}
+
+.filters-sidebar .reset-btn {
+  background: #6c757d;
+  color: #fff;
+}
+
+.filters-sidebar .reset-btn:hover {
+  background: #5a6268;
+}
+
+/* ---------- Projects Grid ---------- */
+.projects-grid-container {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2x2 grid */
+  gap: 1.5rem;
+}
+
+/* ---------- Project Card ---------- */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.project-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.project-details {
+  flex: 1;
+  padding: 1rem 1.2rem;
+}
+
+.project-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.project-details p {
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+  color: #475569;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1024px) {
+  .all-projects-container {
+    flex-direction: column;
+    padding: 3rem 1rem;
+  }
+
+  .filters-sidebar {
+    position: relative;
+    top: 0;
+    margin-bottom: 1.5rem;
+  }
+
+  .projects-grid-container {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+/* ---------- Apply Button ---------- */
+.apply-btn {
+  background-color: #463271; /* Primary purple */
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.apply-btn:hover {
+  background-color: #5e47a0; /* Slightly lighter on hover */
+}
+
+/* ---------- Reset Button ---------- */
+.reset-btn {
+  background-color: #6c757d; /* Gray */
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.reset-btn:hover {
+  background-color: #495057; /* Darker gray on hover */
+}
